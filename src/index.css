@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #0e1013;
+  --color-panel: #14171c;
+  --color-surface: #1b1f26;
+  --color-surface-hover: #232832;
+  --color-hairline: #262b34;
+  --color-hairline-strong: #343b48;
+  --color-ink: #e8ecf2;
+  --color-ink-muted: #9ba4b2;
+  --color-ink-dim: #6f7887;
+  --color-accent: #e09f3e;
+  --color-accent-hover: #ecb054;
+  --color-accent-ink: #111317;
+  --color-keep: #2eb67d;
+  --color-cut: #e05252;
+  --color-warn: #d99b26;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #0e1013;
+    color: #e8ecf2;
+    font-family: var(--font-sans);
+  }
+
+  /* Subtle dark scrollbars for desktop editor ergonomics */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0e1013;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2b313c;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3d4656;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.cut-hatch {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(224, 82, 82, 0.22),
+    rgba(224, 82, 82, 0.22) 6px,
+    rgba(224, 82, 82, 0.06) 6px,
+    rgba(224, 82, 82, 0.06) 12px
+  );
+}
+
+.pause-hatch {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(217, 155, 38, 0.2),
+    rgba(217, 155, 38, 0.2) 5px,
+    rgba(217, 155, 38, 0.05) 5px,
+    rgba(217, 155, 38, 0.05) 10px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

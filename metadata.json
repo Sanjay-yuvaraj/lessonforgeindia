@@ -1,0 +1,6 @@
+{
+  "name": "LessonForge AI",
+  "description": "AI-powered educational video editing studio for teachers and educators. Local-first browser editing with Gemini-powered transcription, analysis, editing suggestions, subtitles, overlays, and FFmpeg WebAssembly export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

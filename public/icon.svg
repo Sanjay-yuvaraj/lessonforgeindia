@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0E1013"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="none" stroke="#262B34" stroke-width="10"/>
+  <!-- Stylized timeline waveform + play mark in LessonForge warm amber -->
+  <rect x="116" y="232" width="24" height="48" rx="12" fill="#E09F3E" opacity="0.72"/>
+  <rect x="160" y="180" width="24" height="152" rx="12" fill="#E09F3E"/>
+  <rect x="204" y="136" width="24" height="240" rx="12" fill="#E09F3E"/>
+  <path d="M276 168 L398 256 L276 344 Z" fill="#E8ECF2"/>
+</svg>
